@@ -32,7 +32,7 @@ Through the analysis of 15,000 billing records, the dashboard revealed a clear "
 
 ### **Dashboard Features & UX Design**
 To ensure executive adoption, the dashboard utilizes a **Modern "App-Style" Layout**:
-* **Sidebar Navigation:** A dedicated dark-mode rail for context switching (Year/Department filters), keeping the data canvas clean.
+* **Sidebar Navigation:** A dedicated dark-mode rail for context switching (Department filter), keeping the data canvas clean.
 * **Card UI Design:** White content cards on a grey background with subtle drop shadows to create visual hierarchy and depth.
 * **KPI "BANs" (Big Angled Numbers):** Immediate visibility into Total Revenue, Net Collection Rate (NCR), and Denial Rate.
 * **Tooltip Intelligence:** Hover-over functionality that reveals a mini-chart of "Denial Rate by Department," allowing users to diagnose root causes without leaving the main view.
